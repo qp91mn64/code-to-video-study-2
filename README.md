@@ -2,7 +2,7 @@
 
 这个代码仓库最初目的是，看一看 AI 能不能写代码得到视频，以及如果可以，稍微比较一下不同模型效果的差异。
 
-模型及 AI 编程工具：DeepSeek-V4.1-Flash-1214 + DeepSeek Harness。模型用官网 API。
+模型及 AI 编程工具：DeepSeek-V4.1-Flash-1214 + DeepSeek Harness（DSH），DSH 内账号路由。
 
 AGENTS.md 以及有关技能，来自另一个代码仓库 [xor-agent](https://github.com/qp91mn64/xor-agent)，有删改。
 
